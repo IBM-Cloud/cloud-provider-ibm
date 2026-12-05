@@ -1,6 +1,6 @@
 module cloud.ibm.com/cloud-provider-ibm
 
-go 1.27.3
+go 1.27.4
 
 require (
 	github.com/IBM/go-sdk-core/v5 v5.25.4
