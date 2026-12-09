@@ -31,7 +31,7 @@ var (
 )
 
 // Version is overwritten during builds.
-var Version = "v1.36.7"
+var Version = "v1.36.8"
 
 func PrintVersionAndExitIfRequested() {
 	if versionFlag {
